@@ -7,3 +7,10 @@ This version has breaking changes — APIs, conventions, and file structure may 
 This block is written and re-added by `next dev` — verify at `node_modules/next/dist/server/lib/generate-agent-files.js`. Removing it from a diff only re-creates the uncommitted change; committing it with your work keeps the tree clean.
 
 <!-- END:nextjs-agent-rules -->
+
+## Which Newsroom repo?
+
+- This repo owns the standalone Newsroom web app. For Hermes gateway address, authentication, or connectivity from the web app, start at `src/newsroom/hermes/server.ts`.
+- For a Desktop sidebar entry, embedded URL, launcher, or theme issue, start at `desktop/plugin.js` in [hermes-newsroom-plugin](https://github.com/BkashJEE/hermes-newsroom-plugin).
+- If the same URL fails in a normal browser, start here. If it works there but fails inside Hermes Desktop, start in the plugin.
+- For app changes, run `npm test`.
